@@ -1,0 +1,31 @@
+# ==============================================================================
+# Chess Plugin Configuration
+# ==============================================================================
+
+elo:
+  # Starting Elo rating for new players
+  starting-elo: 1000
+  # Standard Elo K-factor used for PvP matches
+  k-factor: 32
+  # Floor for player Elo ratings
+  min-elo: 100
+  # If true, matches against bots affect player Elo (using bot Elo as opponent rating).
+  # If false, beating bots only increments bot_wins (and streaks are only updated in PvP).
+  bots-affect-elo: false
+
+match:
+  # Default board mode for players: "3d" (floating 3D Tabletop, zero inventory touched) or "gui" (2D chest GUI)
+  default-board-mode: "3d"
+  # Per-move time limit in seconds (0 disables the turn timer)
+  turn-time-seconds: 60
+  # Seconds before a disconnected player forfeits (0 = instant forfeit)
+  disconnect-forfeit-seconds: 15
+  # Seconds before a player who closes the board GUI forfeits (use /chess resume to return)
+  gui-close-forfeit-seconds: 15
+  # Seconds before a duel invitation expires
+  duel-invite-expire-seconds: 60
+  # If true, pawns automatically promote to a Queen; if false, shows inline 4-piece selector
+  auto-queen-promotion: false
+  # Natural bot think-time delay range (milliseconds)
+  bot-delay-min-ms: 500
+  bot-delay-max-ms: 1000
